@@ -1,2 +1,2 @@
-![ITI220_LAB9](https://user-images.githubusercontent.com/48305105/200649731-8cce6a4f-cc18-4fa1-8c3e-3a21a3cf401b.jpg)
+This page is for the pin layout and circuit diagram of the MSP420 board for LAB9 ITI220 class
 
